@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flake8_async للغة APL
 
 مكتبة flake8_async للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flake8_async`.
